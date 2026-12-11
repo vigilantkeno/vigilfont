@@ -64,3 +64,25 @@
   if (wide.addEventListener) wide.addEventListener("change", onChange);
   else if (wide.addListener) wide.addListener(onChange);
 })();
+
+/* Counting. Until December 2026 this site could say how many people read a page and not
+   how many downloaded the font, which is the only number that matters here.
+   Page views and a "download" event go to Vercel Web Analytics: cookieless, same-origin,
+   no identifier. The same click is also sent to Google Analytics as a "download" event,
+   under the consent settings in the page head. nav.js is on every page, so this is too.
+   See /privacy. */
+(function () {
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  if (!/^(localhost|127\.|\[::1\])/.test(location.host)) {
+    var s = document.createElement("script");
+    s.defer = true; s.src = "/_vercel/insights/script.js";
+    document.head.appendChild(s);
+  }
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest('a[download], a[href*="downloads/"]');
+    if (!a) return;
+    var file = (a.getAttribute("download") || a.getAttribute("href") || "").split("/").pop().split("?")[0].slice(0, 80);
+    window.va("event", { name: "download", data: { file: file, page: location.pathname } });
+    if (typeof window.gtag === "function") window.gtag("event", "download", { file_name: file, page_path: location.pathname });
+  });
+})();
