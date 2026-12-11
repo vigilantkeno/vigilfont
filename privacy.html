@@ -66,7 +66,7 @@ gtag('config', 'G-0MGERCVZC8', {
     <nav><a href="/#tester">Try it</a><a href="/#weights">Weights</a><a href="/notes">Notes</a><a href="/#use">Use it</a><a href="/#download">Download</a></nav>
   </div>
   <div class="hero-body">
-    <span class="meta">Last updated 25 September 2026</span>
+    <span class="meta">Last updated 11 December 2026</span>
     <h1>Privacy</h1>
     <p class="standfirst">Vigil is free and there is nothing to sign up for. Here is what the font files do, what this site counts, and why there is no cookie banner.</p>
     <div aria-hidden="true" class="glyph" style="font-weight:600">&sect;</div>
@@ -83,10 +83,12 @@ gtag('config', 'G-0MGERCVZC8', {
 <p>If you link the webfonts from <code>vigilfont.com/fonts</code> on your own site, your visitors&rsquo; browsers fetch those files from our host. That request is an ordinary server log line &mdash; an IP address and a timestamp &mdash; and nothing else. It is not tied to analytics and it does not follow anybody anywhere.</p>
 
 <h2>This website</h2>
-<p>vigilfont.com uses Google Analytics to see which pages people read and which sites send them here.</p>
+<p>vigilfont.com counts two things: which pages people read, and how many times the font files are downloaded. It uses two tools to do it.</p>
+<p><strong>Vercel Analytics</strong>, added on 11 December 2026, counts page views and download clicks without cookies and without building a profile of you. It records the page, the referrer, the file name, and coarse details like country, browser and device type. It does not fingerprint you.</p>
+<p><strong>Google Analytics</strong> shows which sites send people here, and receives the same download count.</p>
 <p>It runs with Google&rsquo;s consent settings set deliberately. Advertising storage and signals are <strong>denied everywhere</strong> &mdash; Vigil does not advertise, so the tag never asks. Analytics cookies are <strong>denied in the EEA, the UK and Switzerland</strong>, where visitors are counted only by Google&rsquo;s cookieless pings. Elsewhere an analytics cookie is set, which is what lets us tell a returning reader from a new one.</p>
 <p>That is also why there is no cookie banner. Where consent would be required, nothing is stored, so there is nothing to ask you about. What Google does receive is covered by <a href="https://policies.google.com/privacy">their privacy policy</a>, and any tracker or ad blocker will stop it regardless.</p>
-<p>Standard server logs are kept by Vercel, our host, for security and reliability. Downloading Vigil requires nothing from you.</p>
+<p>Standard server logs are kept by Vercel, our host, for security and reliability. Downloading Vigil requires nothing from you: the count is of clicks, not of people.</p>
 
 <h2>Children</h2>
 <p>This site is not directed at children. It collects only the analytics described above, and never asks anyone for a name, an email address or any other personal detail.</p>
