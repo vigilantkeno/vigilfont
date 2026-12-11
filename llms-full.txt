@@ -781,7 +781,7 @@ Vigil is designed by Keno Vigil (thinkkeno.com) in Cary, North Carolina. Derived
 
 All notesBack to VigilPrivacythinkkeno.com/#contact
 
-## Coca-Cola font: the logo isn’t a font at all — Vigil
+## Coca-Cola font: Spencerian script, not a typeface — Vigil
 
 https://www.vigilfont.com/notes/coca-cola-font
 
@@ -2173,7 +2173,7 @@ Vigil is designed by Keno Vigil (thinkkeno.com) in Cary, North Carolina. Derived
 
 All notesBack to VigilPrivacythinkkeno.com/#contact
 
-## The Spotify font is Spotify Mix — Vigil
+## Spotify Mix: the Spotify font you can’t download — Vigil
 
 https://www.vigilfont.com/notes/spotify-font
 
@@ -2190,7 +2190,7 @@ pbd
 
 Spotify uses Spotify Mix, a bespoke typeface launched in May 2024. It was drawn by the Berlin foundry Dinamo with Spotify's in-house creative team over roughly eighteen months, and it replaced Spotify Circular — the customised Circular the company had run on for years.
 
-That last clause is where almost every other answer to this question goes wrong.
+That last clause is where almost every other answer to this question goes wrong. (If you came for a download: there isn’t one, in any width, and what to use instead is at the end.)
 
 ## The error worth correcting first
 
@@ -2261,11 +2261,17 @@ Variable font technology is what made that practical. Shipping condensed-through
 
 The second thing worth noticing is that Mix's most distinctive feature is in the counters — the holes. Counters are where a typeface's character actually lives, far more than the outer silhouette, and they are the first thing to close up at small sizes or low contrast. Putting the brand idea there is a confident bet that the family will mostly be seen large.
 
-## What you can actually use
+## Can you download Spotify Mix?
 
-Spotify Mix is proprietary. It is not sold, and it will not be. Circular can be licensed from Lineto, and it remains a genuinely good typeface. Anything offered as a free Spotify font download is an unlicensed copy of Circular, which is piracy with extra steps.
+No. Spotify Mix is proprietary — Spotify announced it under the headline “Our New and Exclusive Font” — and it is not sold. Circular, the typeface it replaced, can be licensed from Lineto, and it remains a genuinely good typeface.
 
-If what appeals is the category rather than the brand, plenty of geometric sans-serifs are free and legitimate. The field guide covers the options, and Vigil is one of them — a geometric sans with open counters and a large lowercase, free under the SIL Open Font License.
+That covers every width. A search for “Spotify Mix Wide” or “Spotify Mix Narrow” is a search for a file that was never released. Dinamo describes one variable font with “a large width and weight range,” and neither the foundry nor Spotify publishes a list of named cuts, let alone a download. The zips that carry those names come with no licence, whatever is inside them, which is piracy with extra steps.
+
+What is free, legitimate and nearby depends on which part of Mix you were after:
+
+- The width range. Archivo and Instrument Sans are open-source variable fonts with a width axis as well as a weight axis, both on Google Fonts. Neither is drawn like Mix. Both will go from narrow to wide in one file, which is the part most people asking for “Mix Wide” actually need.
+
+- The friendly geometric look of the Circular years. Plenty of geometric sans-serifs are free. The field guide covers the options, and Vigil is one of them — a geometric sans with open counters and a large lowercase, free under the SIL Open Font License. Its one axis is weight. It has no wide cut.
 
 What Vigil will not do is imitate Spotify Mix, and it is worth saying plainly. Mix is a wide variable system with genre-mixing terminals and alternate sets, built by a commercial foundry over eighteen months for one company's specific surfaces. Vigil is a straight geometric sans for people who need good type and have no budget. Different problems. Reaching for a free font to imitate a bespoke one is the reliable way to end up with something that looks like a near-miss, and a near-miss reads worse than an honest difference.
 
@@ -2290,7 +2296,7 @@ Vigil is designed by Keno Vigil (thinkkeno.com) in Cary, North Carolina. Derived
 
 All notesBack to VigilPrivacythinkkeno.com/#contact
 
-## The Stranger Things font is ITC Benguiat — Vigil
+## Stranger Things font: ITC Benguiat (it isn’t free) — Vigil
 
 https://www.vigilfont.com/notes/stranger-things-font
 
@@ -2806,7 +2812,7 @@ Vigil is designed by Keno Vigil (thinkkeno.com) in Cary, North Carolina. Derived
 
 All notesBack to VigilPrivacythinkkeno.com/#contact
 
-## Constitution font: it’s handwriting, not type — Vigil
+## What font is the Constitution written in? None — Vigil
 
 https://www.vigilfont.com/notes/what-font-is-the-constitution-written-in
 
